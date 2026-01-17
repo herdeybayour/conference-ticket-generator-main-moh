@@ -1,0 +1,274 @@
+*{
+    margin: 0%;
+    padding: 0;
+    
+
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+
+}
+body{
+    background-image: url(/conference-ticket-generator-main/assets/images/background-desktop.png);
+    background-size:cover;
+    background-position: center;
+    height:100vh;
+}
+.line{
+    position:fixed;
+    margin-top: -320px;
+    
+}
+
+
+.circle{
+    position: absolute;
+    margin-top: -80px;
+}
+.circles{
+    position: absolute;
+    margin-top: 300px;
+    height: 180px;
+    margin-left: 805px;
+}
+.line-top{
+    position: absolute;
+    height: 400px;
+    bottom: 0%;
+    
+}
+.top-line{
+    position: absolute;
+    margin-left: 818px;
+}
+.buttom-mobile{
+    display: none;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 30px;
+    
+}
+.img-1{
+    margin-top: 20px;
+}
+.h1{
+    text-align: center;
+    color: white;
+    padding-inline: 400px;
+}
+.name{
+   background: linear-gradient(to right,hsl(7, 86%, 67%) 65% , hsl(0, 0%, 100%));
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+   font-weight: bold;
+ 
+}
+.emails{
+    color: hsl(252, 6%, 83%);
+    text-align: center;
+    padding-inline: 400px;
+}
+.email{
+    color: hsl(7, 86%, 67%);
+}
+.hard{
+    height: 200px;
+    width: 400px;
+    margin-top: 10px;
+    background-image: url(/conference-ticket-generator-main/assets/images/pattern-ticket.svg);
+    background-size: contain ;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+    z-index: 1;
+}
+.harder{
+    display: grid;
+    grid-template-rows: repeat(2,1fr);
+    row-gap: 80px;
+    z-index: 1;
+}
+.first{
+    margin-top: 10px;
+    display: flex;
+    column-gap: 10px;
+}
+.img3{
+    height: 30px;
+}
+.pics{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+.pics > h2{
+    
+    color: white;
+}
+.pics > p{
+    color: hsl(252, 6%, 83%) ;
+    font-size: 11px;
+}
+.img4{
+    height: 50px;
+}
+.last{
+    display: flex;
+    column-gap: 10px;
+}
+.sad1{
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+   
+ 
+}
+.sad1 > h3{
+color: white;
+font-weight: lighter;
+}
+.sad{
+display: flex;
+column-gap: 3px;
+align-content: center;
+ margin-top: 5px;
+}
+.gith{
+    height: 15px;
+}
+.sad > p{
+    color: hsl(252, 6%, 83%);
+    font-size: 11px;
+   
+}
+.hard > p{
+    color: rgba(254, 254, 254, 0.4) ;
+    font-size: 20px;
+    display: flex;
+    transform: rotate(90deg);
+    position: relative;
+    margin-left: 390px;
+    margin-top: -140px;
+}
+@media(min-width:501px) and (max-width:900px){
+    body{
+        background-image: url(/conference-ticket-generator-main/assets/images/background-tablet.png);
+    background-size:cover;
+    background-position: center;
+    }
+    .line{
+        margin-top: 0px;
+    }
+    .circle{
+        height: 250px;
+        margin-top: -66px;
+    }
+   
+    .line-top{
+        display: none;
+    }
+    .top-line{
+        height: 150px;
+        margin-left: 490px;
+        margin-top: 40px;
+    }
+    .buttom-mobile{
+        display: block;
+        position: absolute;
+        height: 300px;
+        bottom: 0%;
+    }
+    .img-1{
+        margin-top: 30px;
+    }
+    .h1{
+        margin-top: 30px;
+        font-size: large;
+        padding-inline: 200px;
+    }
+    .emails{
+        font-size: large;
+        padding-inline: 20px;
+        padding-inline: 180px;
+    }
+    .hard{
+        margin-top: 80px;
+        width: 400px;
+    }
+    .harder{
+        row-gap: 70px;
+        padding-top: 10px;
+    }
+    .hard > p{
+        margin-left: 380px;
+        
+    }
+    .circles{
+        margin-left: 630px;
+        height: 200px;
+        margin-top: 700px;
+    }
+}
+@media(width < 500px){
+    body{
+    background-image: url(/conference-ticket-generator-main/assets/images/background-mobile.png);
+    background-size:cover;
+    background-position: center;
+    }
+    .line{
+        margin-top: -280px;
+    }
+    .circle{
+        height: 100px;
+        margin-top: -30px;
+    }
+    .circles{
+        margin-top: ;
+    }
+    .line-top{
+        display: none;
+    }
+    .top-line{
+        height: 60px;
+        margin-left: 280px;
+        margin-top: 40px;
+    }
+    .buttom-mobile{
+        display: block;
+        position: absolute;
+        height: 200px;
+        bottom: 0%;
+    }
+    .h1{
+        font-size: small;
+        padding-inline: 40px;
+    }
+    .emails{
+        font-size: 15px;
+        text-wrap: 3px;
+        padding-inline: 20px;
+    }
+    .hard{
+        height: 170px;
+        width: 290px;
+    }
+    .harder{
+        row-gap: 34px;
+        padding-top: 10px;
+    }
+    .hard > p{
+        margin-left: 280px;
+        margin-top: -120px;
+    }
+    .circles{
+        margin-left: 330px;
+        height: 100px;
+        margin-top: 500px;
+    }
+}
